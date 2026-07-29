@@ -2,14 +2,14 @@ import { useState } from 'react'
 import Navbar from "./component/navbar"
 import { Link } from "react-router-dom"
 import { createBrowserRouter, RouterProvider } from "react-router-dom"
-import Home from "./Component/home"
+import Home from "./component/home"
 import Login from "./component/login"
-import About from "./Component/about"
-import Education from "./Component/education"
-import Projects from "./Component/projects"
-import Skills from "./Component/skill"
-import Contact from "./Component/contact"
-import Achievements from "./Component/achievements"
+import About from "./component/about"
+import Education from "./component/education"
+import Projects from "./component/projects"
+import Skills from "./component/skill"
+import Contact from "./component/contact"
+import Achievements from "./component/achievements"
 
 
 function App() {
