@@ -1,0 +1,27 @@
+body {
+  margin: 0;
+  padding: 0;
+  padding-top: 65px; /* space for fixed navbar */
+  min-height: 100vh;
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background: linear-gradient(135deg, #ff4e50, #f9d423, #24c6dc, #ff6a95, #56ab2f);
+  background-size: 400% 400%;
+  animation: gradientMove 12s ease infinite;
+}
+
+@keyframes gradientMove {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+.App {
+  min-height: 100vh;
+  width: 100%;
+}

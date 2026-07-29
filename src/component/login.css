@@ -1,0 +1,98 @@
+.login-shell {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding-top: 90px;
+}
+
+.login-window {
+  width: 100%;
+  max-width: 420px;
+  background: #171D24;
+  border: 1px solid #38414D;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.3);
+  margin: 0 20px;
+}
+
+.login-body {
+  padding: 24px 26px 28px;
+  display: flex;
+  flex-direction: column;
+}
+
+.login-label {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.75rem;
+  color: #64707D;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin: 14px 0 8px;
+}
+
+.login-input {
+  background: #1F2731;
+  border: 1px solid #38414D;
+  border-radius: 6px;
+  padding: 12px 14px;
+  color: #E8ECF1;
+  font-family: 'Inter', sans-serif;
+  font-size: 0.95rem;
+  outline: none;
+  transition: border-color 0.2s ease;
+}
+
+.login-input:focus {
+  border-color: #5FE3C0;
+}
+
+.login-textarea {
+  resize: vertical;
+  font-family: 'Inter', sans-serif;
+  min-height: 90px;
+}
+
+.login-submit {
+  margin-top: 18px;
+  border: none;
+  cursor: pointer;
+  width: 100%;
+  text-align: center;
+}
+
+.login-error {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.82rem;
+  color: #F2726B;
+  margin: 12px 0 0;
+}
+
+.login-success {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.82rem;
+  color: #5FE3C0;
+  margin: 12px 0 0;
+}
+
+.login-divider {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 0 26px;
+}
+
+.login-divider::before,
+.login-divider::after {
+  content: '';
+  flex: 1;
+  height: 1px;
+  background: #38414D;
+}
+
+.login-divider span {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.72rem;
+  color: #64707D;
+  white-space: nowrap;
+}
