@@ -1,7 +1,4 @@
 
-
-@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap');
-
 :root {
   /* -- color tokens -- */
   --bg: #1B2229;
@@ -14,12 +11,12 @@
   --text-muted: #93A1B0;
   --text-faint: #64707D;
 
-  --accent: #5FE3C0;        /* mint/teal - primary signature color */
+  --accent: #5FE3C0;        
   --accent-strong: #37C2A1;
-  --accent-warm: #F2B366;   /* amber - secondary highlight */
+  --accent-warm: #F2B366;  
   --accent-soft: rgba(95, 227, 192, 0.12);
 
-  /* -- type tokens -- */
+  
   --font-display: 'Space Grotesk', sans-serif;
   --font-body: 'Inter', sans-serif;
   --font-mono: 'JetBrains Mono', monospace;

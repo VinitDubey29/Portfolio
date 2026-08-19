@@ -76,6 +76,7 @@ const Home = () => {
             <Link to="/skill" className="btn-link">view all skills →</Link>
           </div>
         </div>
+         
 
       </div>
     </div>

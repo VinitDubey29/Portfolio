@@ -14,6 +14,9 @@ import Achievements from "./component/achievements"
 
 function App() {
 
+
+
+
 const router = createBrowserRouter([{
       path:"/",
       element:<Login/>
@@ -55,10 +58,11 @@ const router = createBrowserRouter([{
   return (
   <>
   <RouterProvider router={router}/>
+       
 
 
 
-
+ 
    </>
   )
 }
